@@ -26,7 +26,7 @@ The project also includes Swagger API Documentation for easy API testing and exp
 Start the application
 
 ```bash
-npm start
+npm run dev
 ```
 
 The Server will start running at:
