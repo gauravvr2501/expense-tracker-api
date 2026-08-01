@@ -1,0 +1,30 @@
+[
+  {
+    "id": "2458c5af-f636-40c8-8fea-f9e98555b2b4",
+    "title": "Shoes",
+    "amount": 2499,
+    "category": "Shopping",
+    "date": "2026-07-31"
+  },
+  {
+    "id": "6b27c52a-3ea3-48fa-8cd6-617c3621722f",
+    "title": "T-Shirt",
+    "amount": 499,
+    "category": "Shopping",
+    "date": "2026-08-01"
+  },
+  {
+    "id": "5c54aa9a-6e0d-4e77-bbf4-039df5758ca4",
+    "title": "Coffee",
+    "amount": 200,
+    "category": "Food",
+    "date": "2026-08-01"
+  },
+  {
+    "id": "42abeaad-4e5a-4b1f-a9be-b92d153619cc",
+    "title": "Pizza",
+    "amount": 350,
+    "category": "Food",
+    "date": "2026-08-01"
+  }
+]
