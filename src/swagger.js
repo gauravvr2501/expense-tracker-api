@@ -9,6 +9,10 @@ const options = {
             description: "A REST API for managing personal expenses",
         },
         servers: [
+             {
+        url: "https://expense-tracker-api-92fb.onrender.com",
+        description: "Production Server",
+    },
             {
                 url: "http://localhost:3000",
             },
